@@ -1,0 +1,121 @@
+/* Polices auto-hébergées (licence SIL OFL) : Cormorant Garamond, Jost, Mrs Saint Delafield. */
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:500;font-display:swap;src:url(../fonts/cormorant-garamond-italic.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:500;font-display:swap;src:url(../fonts/cormorant-garamond.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:600;font-display:swap;src:url(../fonts/cormorant-garamond.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Jost';font-style:normal;font-weight:300;font-display:swap;src:url(../fonts/jost.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Jost';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/jost.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Jost';font-style:normal;font-weight:500;font-display:swap;src:url(../fonts/jost.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Mrs Saint Delafield';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/mrs-saint-delafield.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+/* Pepet Conseil : charte du logo, noir et blanc, capitales à empattements espacées, monogramme manuscrit. */
+:root{--noir:#0b0b0b;--noir-2:#161616;--blanc:#fff;--papier:#f6f5f2;--encre:#151515;--gris:#5f5f5f;--gris-clair:#a9a9a9;--ligne:#e3e1dc;--ligne-nuit:#2c2c2c;--serif:'Cormorant Garamond',Garamond,'Times New Roman',serif;--sans:'Jost','Segoe UI',system-ui,sans-serif;--script:'Mrs Saint Delafield','Brush Script MT',cursive;--gout:max(5vw,20px)}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--blanc);color:var(--encre);font:400 17px/1.65 var(--sans);overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--blanc);color:var(--noir);padding:10px 16px;z-index:10}
+.skip:focus{left:16px;top:16px}
+.wrap{max-width:1120px;margin:0 auto;padding-left:var(--gout);padding-right:var(--gout)}
+
+/* Logo (wordmark) */
+.logo{display:inline-flex;align-items:center;text-decoration:none;color:inherit;font:500 15px/1 var(--serif);letter-spacing:.24em;text-transform:uppercase;white-space:nowrap}
+.logo__cp{font:400 2.9em/0 var(--script);letter-spacing:0;text-transform:none;margin:0 .34em 0 .12em;transform:translateY(.06em)}
+.logo--grand{font-size:clamp(17px,3.4vw,30px)}
+
+/* En-tête */
+.hd{background:var(--noir);color:var(--blanc);position:sticky;top:0;z-index:5;border-bottom:1px solid var(--ligne-nuit)}
+.hd .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px 32px;flex-wrap:wrap;padding-block:16px}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 28px}
+.nav a{text-decoration:none;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#d9d9d9;padding-block:6px;display:inline-block}
+.nav a:hover{color:var(--blanc);text-decoration:underline;text-underline-offset:6px}
+
+/* Ouverture */
+.hero{background:var(--noir);color:var(--blanc);position:relative;overflow:hidden}
+.hero .wrap{padding-block:clamp(72px,12vw,150px) clamp(64px,10vw,128px);position:relative}
+.hero__mono{position:absolute;right:-.02em;bottom:-.22em;font:400 clamp(260px,42vw,560px)/1 var(--script);color:#fff;opacity:.07;pointer-events:none;user-select:none}
+.surtitre{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--gris-clair);margin:0 0 28px}
+.hero h1{font:500 clamp(44px,7.4vw,92px)/1.02 var(--serif);letter-spacing:-.01em;margin:0 0 28px;max-width:15ch}
+.hero p.chapo{font-size:clamp(18px,2vw,20px);font-weight:300;color:#e6e6e6;max-width:46ch;margin:0 0 40px}
+.btns{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-block;text-decoration:none;font-size:13px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;padding:16px 26px;border:1px solid currentColor;transition:background .2s,color .2s}
+.btn--plein{background:var(--blanc);color:var(--noir);border-color:var(--blanc)}
+.btn--plein:hover{background:transparent;color:var(--blanc)}
+.btn--ligne:hover{background:var(--blanc);color:var(--noir)}
+.clair .btn--plein{background:var(--noir);color:var(--blanc);border-color:var(--noir)}
+.clair .btn--plein:hover{background:transparent;color:var(--noir)}
+
+/* Sections */
+.sec{padding-block:clamp(72px,10vw,128px)}
+.sec--papier{background:var(--papier)}
+.sec__tete{display:grid;gap:16px 64px;margin-bottom:clamp(40px,6vw,64px)}
+@media(min-width:860px){.sec__tete{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:end}}
+.etiquette{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--gris);margin:0 0 14px}
+h2{font:500 clamp(34px,4.6vw,54px)/1.06 var(--serif);margin:0;letter-spacing:-.005em}
+.sec__tete p{margin:0;color:var(--gris);max-width:52ch}
+
+/* Approche : trois temps */
+.temps{list-style:none;margin:0;padding:0;display:grid;gap:0;border-top:1px solid var(--encre)}
+@media(min-width:860px){.temps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.temps li{padding:32px 0 8px;border-bottom:1px solid var(--ligne)}
+@media(min-width:860px){.temps li{padding:36px 36px 8px 0;border-bottom:0}.temps li+li{padding-left:36px;border-left:1px solid var(--ligne)}}
+.temps h3,.domaine h3{font:600 26px/1.15 var(--serif);margin:0 0 12px}
+.temps p,.domaine p{margin:0 0 16px;color:var(--gris)}
+.temps .mot{font:400 44px/1 var(--script);display:block;margin-bottom:14px;color:var(--encre)}
+
+/* Domaines */
+.domaines{display:grid;gap:0;border-top:1px solid var(--encre)}
+@media(min-width:760px){.domaines{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.domaine{padding:32px 0;border-bottom:1px solid var(--ligne)}
+@media(min-width:760px){.domaine:nth-child(odd){padding-right:48px;border-right:1px solid var(--ligne)}.domaine:nth-child(even){padding-left:48px}}
+.domaine ul{margin:0;padding-left:18px;color:var(--encre)}
+.domaine li{margin-bottom:4px}
+.nb{font-size:14px;color:var(--gris);margin-top:28px;max-width:70ch}
+
+/* Le cabinet */
+.cabinet{display:grid;gap:40px 72px;align-items:center}
+@media(min-width:860px){.cabinet{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}}
+.carte{background:var(--noir);color:var(--blanc);aspect-ratio:4/5;display:grid;place-items:center;position:relative;max-width:440px;width:100%}
+.carte__cp{font:400 clamp(150px,22vw,230px)/1 var(--script);transform:translateY(.08em)}
+.carte__nom{position:absolute;left:0;right:0;bottom:28px;text-align:center;font:500 13px/1 var(--serif);letter-spacing:.32em;text-transform:uppercase;color:#cfcfcf}
+.cabinet blockquote{margin:28px 0;padding-left:22px;border-left:1px solid var(--encre);font:italic 500 clamp(22px,2.6vw,28px)/1.35 var(--serif)}
+.signature{display:flex;flex-direction:column;gap:2px}
+.signature strong{font:600 22px/1.2 var(--serif)}
+.signature span{color:var(--gris);font-size:15px}
+.faits{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(7em,1fr));gap:16px;border-top:1px solid var(--ligne);padding-top:24px}
+.faits b{display:block;font:600 24px/1.1 var(--serif)}
+.faits span{font-size:14px;color:var(--gris)}
+
+/* Contact */
+.contact{background:var(--noir);color:var(--blanc)}
+.contact .sec__tete p,.contact .etiquette{color:var(--gris-clair)}
+.coord{display:grid;gap:0;border-top:1px solid #f2f2f2}
+@media(min-width:760px){.coord{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.coord>div{padding:28px 0;border-bottom:1px solid var(--ligne-nuit)}
+@media(min-width:760px){.coord>div{padding:32px 32px 32px 0;border-bottom:0}.coord>div+div{padding-left:32px;border-left:1px solid var(--ligne-nuit)}}
+.coord h3{font-size:13px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--gris-clair);margin:0 0 12px}
+.coord p{margin:0;font:500 24px/1.3 var(--serif)}
+.coord a{text-decoration:none;border-bottom:1px solid #555}
+.coord a:hover{border-color:var(--blanc)}
+.contact .btns{margin-top:48px}
+
+/* Pied de page */
+.pied{background:var(--noir);color:var(--gris-clair);border-top:1px solid var(--ligne-nuit);font-size:14px}
+.pied .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between;padding-block:32px}
+.pied .logo{color:var(--blanc);font-size:13px}
+.pied ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 24px}
+.pied a{text-decoration:none}
+.pied a:hover{color:var(--blanc);text-decoration:underline}
+
+/* Page légale */
+.legal{padding-block:clamp(56px,8vw,96px)}
+.legal h1{font:500 clamp(38px,5vw,56px)/1.05 var(--serif);margin:0 0 40px}
+.legal h2{font-size:28px;margin:44px 0 12px}
+.legal p,.legal dl{max-width:70ch}
+.legal dl{display:grid;grid-template-columns:minmax(0,max-content) minmax(0,1fr);gap:8px 24px;margin:0}
+.legal dt{color:var(--gris)}
+.legal dd{margin:0}
+@media(max-width:560px){.legal dl{grid-template-columns:minmax(0,1fr)}.legal dd{margin-bottom:10px}}
+
+@media(max-width:620px){.hd .wrap{justify-content:center}.nav ul{justify-content:center;gap:4px 20px}.nav a{font-size:12px;letter-spacing:.14em}.hd{position:static}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
