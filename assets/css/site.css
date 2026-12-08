@@ -33,6 +33,7 @@ a{color:inherit}
 /* Ouverture */
 .hero{background:var(--noir);color:var(--blanc);position:relative;overflow:hidden}
 .hero .wrap{padding-block:clamp(72px,12vw,150px) clamp(64px,10vw,128px);position:relative}
+@media(min-width:900px){.hero{min-height:calc(100svh - 66px);display:flex;align-items:center}.hero .wrap{width:100%}}
 .hero__mono{position:absolute;right:-.02em;bottom:-.22em;font:400 clamp(260px,42vw,560px)/1 var(--script);color:#fff;opacity:.07;pointer-events:none;user-select:none}
 .surtitre{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--gris-clair);margin:0 0 28px}
 .hero h1{font:500 clamp(44px,7.4vw,92px)/1.02 var(--serif);letter-spacing:-.01em;margin:0 0 28px;max-width:15ch}
